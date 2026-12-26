@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Labela Salão de Beleza · Mogi Guaçu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cafe:#2b1b15;--cafe2:#1d110d;--mel:#e2b06a;--mel-e:#8a5a1c;--nude:#ead8c6;--off:#faf4ee;--rosa:#9c4a54;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:Figtree,sans-serif;background:var(--off);color:var(--cafe);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.05}
+section,footer{padding:72px var(--pad)}
+.in{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--mel);color:var(--cafe2);font-weight:700;text-decoration:none;border-radius:4px}
+.btn.ghost{background:transparent;color:var(--off);border:1.5px solid var(--mel)}
+.rot{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.dark{background:var(--cafe);color:var(--off)}.dark .rot{color:var(--mel)}.light .rot{color:var(--mel-e)}
+/* topo */
+.topo{background:var(--cafe2);color:var(--off);padding:0;display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.topo .foto{order:1;position:relative;aspect-ratio:4/4.4;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.topo .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--cafe2))}
+.topo .tx{order:2;padding:8px var(--pad) 56px;position:relative}
+.nome{font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:var(--mel);font-weight:700;margin-bottom:18px}
+.topo h1{font-size:clamp(38px,9.6vw,64px);margin-bottom:20px}
+.topo h1 em{font-style:normal;color:var(--mel)}
+.topo p{max-width:46ch;opacity:.9;margin-bottom:28px}
+.bts{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(92vh,820px)}.topo .foto{order:2;aspect-ratio:auto}.topo .foto::after{inset:0 auto 0 0;width:30%;height:auto;background:linear-gradient(90deg,var(--cafe2),transparent)}.topo .tx{order:1;align-self:center;padding:72px var(--pad)}.topo h1{font-size:clamp(48px,5vw,76px)}}
+.faixa{background:var(--mel);color:var(--cafe2);padding:22px var(--pad);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:center;font-weight:600;text-align:center}
+.faixa b{font-family:'Rozha One';font-size:34px;font-weight:400;line-height:1}
+/* vitrine */
+h2{font-size:clamp(32px,6.5vw,52px);margin-bottom:14px}
+.sub{max-width:52ch;margin-bottom:40px;opacity:.85}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--nude);border-radius:2px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/5}.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-size:26px}.cb p{flex:1;opacity:.85}
+.mini{align-self:flex-start;margin-top:8px;min-height:48px;display:inline-flex;align-items:center;padding:0 22px;background:var(--cafe);color:var(--off);text-decoration:none;font-weight:700;border-radius:4px}
+@media(min-width:700px){.vit{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.vit{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* casa */
+.casa{background:var(--cafe2);color:var(--off);display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.casa .pic img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.casa .l{display:grid;gap:10px;margin-top:22px}.casa .l div{padding:14px 0;border-top:1px solid rgba(226,176,106,.35)}.casa .l b{display:block;color:var(--mel);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+@media(min-width:900px){.casa{grid-template-columns:minmax(0,.85fr) minmax(0,1fr);align-items:center;gap:72px}}
+.frase{background:var(--nude);text-align:center;padding:110px var(--pad)}
+.frase p{font-family:'Rozha One';font-size:clamp(30px,6.4vw,56px);line-height:1.12;max-width:20ch;margin:0 auto}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal div{overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}
+.gal .a{grid-column:1/-1;aspect-ratio:16/10}.gal .b,.gal .c,.gal .d{aspect-ratio:3/4}.gal .d{grid-column:1/-1;aspect-ratio:4/3}
+@media(min-width:900px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .a{grid-column:span 2;aspect-ratio:auto}.gal .b,.gal .c{aspect-ratio:auto}.gal .d{grid-column:span 4;aspect-ratio:21/9}}
+/* depoimentos */
+.dep{background:var(--rosa);color:#fff}.dep .rot{color:#f6d9b3}
+.dep .g{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+figure{background:rgba(0,0,0,.18);padding:28px;border-radius:2px}
+blockquote{font-size:18px;margin-bottom:16px}figcaption{font-weight:700}figcaption span{font-weight:500;opacity:.85}
+@media(min-width:900px){.dep .g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--off)}
+.ped form{max-width:720px;background:#fff;border:1px solid var(--nude);padding:28px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}legend{font-family:'Rozha One';font-size:26px;margin-bottom:12px}
+fieldset label{border:1.5px solid var(--nude);padding:12px 16px;border-radius:4px;display:flex;align-items:center}
+fieldset label:has(input[type=checkbox]:checked){background:var(--cafe);color:var(--off);border-color:var(--cafe)}
+label:has(:focus-visible){outline:3px solid var(--mel-e);outline-offset:2px}
+form>label{display:block;font-weight:600;margin-bottom:6px}
+input[type=text]{border:1.5px solid var(--nude);border-radius:4px;padding:0 14px;font:inherit}
+[data-msg]{background:var(--nude);padding:14px 16px;margin:18px 0;border-radius:4px;font-size:15px}
+.ped .btn{background:var(--cafe);color:var(--off);width:100%}
+/* dúvidas */
+.duv{background:var(--nude)}.duv .in{max-width:820px}
+details{border-top:1.5px solid var(--cafe)}details:last-of-type{border-bottom:1.5px solid var(--cafe)}
+summary{font-weight:700;font-size:18px;padding:10px 0}details p{padding:0 0 18px;max-width:60ch}
+/* horário */
+.hor{background:var(--cafe);color:var(--off);padding-bottom:140px}
+.hor .g{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+.hor table{width:100%;border-collapse:collapse}.hor td{padding:12px 0;border-bottom:1px solid rgba(226,176,106,.3)}.hor td:last-child{text-align:right;color:var(--mel);font-weight:700}
+.hor a.l{color:var(--mel)}
+@media(min-width:900px){.hor .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}.hor{padding-bottom:72px}}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.v{transform:none}.fixo .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media(min-width:900px){.fixo{display:none}}
+</style></head><body>
+<header class="topo">
+ <div class="foto" data-abre="0"><img src="img/mechas.jpg" alt="Cabelo ondulado com mechas, visto de costas" width="1100" height="1467"></div>
+ <div class="tx">
+  <div class="nome" data-abre="1">Labela Salão de Beleza</div>
+  <h1 data-abre="2">Cabelo e unhas cuidados em <em>Mogi Guaçu.</em></h1>
+  <p data-abre="3">Mechas, ondas, penteado e esmaltação em gel. Escolha o que você quer e chame a equipe no WhatsApp para marcar.</p>
+  <div class="bts" data-abre="4" data-cta-topo><a data-btn class="btn" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar no WhatsApp</a><a data-btn class="btn ghost" href="#servicos">Ver os serviços</a></div>
+ </div>
+</header>
+<div class="faixa"><b>4,9</b><span>nota no Google, com 144 avaliações</span></div>
+<section id="servicos" class="light"><div class="in"><div class="rot">O que fazemos</div><h2>Escolha o seu</h2><p class="sub">Toque em “Quero marcar” no que você procura e a conversa já abre no WhatsApp com a mensagem pronta. Os valores a equipe passa na conversa.</p><div class="vit"><article class="card" data-entra="foto"><div class="pic"><img src="img/unhas.jpg" alt="Esmaltação em gel" loading="lazy" width="1000" height="1250"></div><div class="cb"><h3>Esmaltação em gel</h3><p>Unhas com acabamento em gel, do francesinha ao brilho.</p><a data-btn class="mini" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20esmalta%C3%A7%C3%A3o%20em%20gel.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero marcar</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/flow-unhas.jpg" alt="Nail art" loading="lazy" width="1000" height="1250"></div><div class="cb"><h3>Nail art</h3><p>Detalhes e brilho nas unhas para quem quer algo a mais.</p><a data-btn class="mini" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20nail%20art.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero marcar</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/mechas-det.jpg" alt="Mechas e luzes" loading="lazy" width="1000" height="1250"></div><div class="cb"><h3>Mechas e luzes</h3><p>Mechas loiras e luzes reversas, com cuidado antes da cor.</p><a data-btn class="mini" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20mechas%20e%20luzes.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero marcar</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/ondas.jpg" alt="Cabelo ondulado" loading="lazy" width="1000" height="1250"></div><div class="cb"><h3>Cabelo ondulado</h3><p>Ondas soltas, com movimento e cor de mel.</p><a data-btn class="mini" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20cabelo%20ondulado.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero marcar</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/penteado.jpg" alt="Penteado" loading="lazy" width="1000" height="1250"></div><div class="cb"><h3>Penteado</h3><p>Penteado para um dia especial, do cabelo preso às ondas.</p><a data-btn class="mini" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20penteado.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero marcar</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/flow-cabelo.jpg" alt="Tratamento" loading="lazy" width="1000" height="1250"></div><div class="cb"><h3>Tratamento</h3><p>Fio cuidado antes e depois da cor.</p><a data-btn class="mini" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20tratamento.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero marcar</a></div></article></div></div></section>
+<section class="casa"><div class="pic" data-entra="foto"><div class="pic"><img src="img/penteado-g.jpg" alt="Roupão da Labela" loading="lazy" width="1000" height="1333"></div></div><div><div class="rot">A casa</div><h2>Rua Herminio Casagrande, 71</h2><p>Jardim Virginia, em Mogi Guaçu. Uma equipe que os clientes citam pelo nome nas avaliações: Larissa, Hellen, Mayara e Mariana.</p><div class="l"><div><b>Esmaltação e unhas</b>Gel, nail art e acabamento.</div><div><b>Cabelo</b>Mechas, luzes, ondas e penteado.</div><div><b>Antes da cor</b>Cabelo avaliado e, se precisar, tratado primeiro.</div></div></div></section>
+<div class="frase"><p data-palavras>Sair do salão com o cabelo e as unhas do jeito que você imaginou.</p></div>
+<section class="light"><div class="in"><div class="rot">Galeria</div><h2>Do salão</h2><p class="sub">Trabalhos feitos na casa.</p><div class="gal"><div class="a"><img src="img/flow-mecha.jpg" alt="Detalhe de mechas de mel" loading="lazy" width="1600" height="900"></div><div class="b"><img src="img/mechas.jpg" alt="Mechas vistas de costas" loading="lazy" width="1100" height="1467"></div><div class="c"><img src="img/unhas-h.jpg" alt="Unhas com glitter e francesinha" loading="lazy" width="1100" height="825"></div><div class="d"><img src="img/ondas-g.jpg" alt="Ondas com mechas claras" loading="lazy" width="1100" height="740"></div></div></div></section>
+<section class="dep"><div class="in"><div class="rot">Quem já passou por aqui</div><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google.</p><div class="g"><figure data-entra="sobe"><blockquote>“Atendimento incrível! Deixaram meu cabelo lindo! O atendimento da Mayara é excepcional, nos trata com amor e sempre atenta ao que dizemos e queremos em nosso atendimento, desde cabelo até mesmo a forma de ser tratada! A melhor! Voltaria mil vezes para ser atendida por ela!”</blockquote><figcaption>Amanda S. <span>· 5 estrelas no Google</span></figcaption></figure><figure data-entra="sobe"><blockquote>“Foi excelente , quero parabenizar toda equipe , mas em especial a Helen por sua dedicação , e competência, a Mayara com seu desempenho e delicadeza e a Mariana por sua criatividade  , capacidade e ter conseguido fazer um verdadeiro milagre nas minhas unhas...rsrs”</blockquote><figcaption>Dulcinha A. <span>· 5 estrelas no Google</span></figcaption></figure><figure data-entra="sobe"><blockquote>“Esse salão é perfeito e complete tem td que precisamos .excelente profissional sem excessão  masss a Larissa Fabiana arrasa como manicure e a May Batista também arrasa  amooooo parabéns a tds”</blockquote><figcaption>Dina T. <span>· 5 estrelas no Google</span></figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="in"><div class="rot" style="color:var(--mel-e)">Monte o seu horário</div><h2>O que vai ser?</h2><p class="sub">Marque o que quer, escreva um detalhe se quiser e envie. A equipe responde com os horários.</p>
+<form data-pedido="5519996341432" data-oi="Oi, Labela! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais horários têm?"><fieldset><legend>Serviços</legend><label><input type="checkbox" value="esmaltação em gel" checked>Esmaltação em gel</label><label><input type="checkbox" value="nail art">Nail art</label><label><input type="checkbox" value="mechas e luzes">Mechas e luzes</label><label><input type="checkbox" value="cabelo ondulado">Cabelo ondulado</label><label><input type="checkbox" value="penteado">Penteado</label><label><input type="checkbox" value="tratamento">Tratamento</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Dia preferido, cor, referência"><p data-msg aria-live="polite">Oi, Labela! Vim pelo site e quero marcar um horário.</p><a data-btn data-envia class="btn" href="https://wa.me/5519996341432" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="in"><div class="rot" style="color:var(--mel-e)">Dúvidas</div><h2>Antes de marcar</h2>
+<details><summary>Como marco meu horário?</summary><p>Pelo botão do WhatsApp deste site. A mensagem já vai pronta e a equipe responde com os horários.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a equipe passa na conversa, de acordo com o que você quer fazer.</p></details>
+<details><summary>Quais dias vocês abrem?</summary><p>De terça a sexta, das 8h às 19h, e aos sábados, das 7h às 20h. Domingo e segunda ficam fechados.</p></details>
+<details><summary>Onde fica o salão?</summary><p>Rua Herminio Casagrande, 71, Jardim Virginia, Mogi Guaçu - SP.</p></details>
+<details><summary>Vocês fazem mechas e unhas no mesmo dia?</summary><p>Pergunte no WhatsApp: a equipe confirma o que cabe no seu horário.</p></details></div></section>
+<footer class="hor"><div class="in g"><div><div class="rot">Horário</div><h2>Quando abrimos</h2><table><tr><td>Segunda</td><td>Fechado</td></tr><tr><td>Terça a sexta</td><td>8h às 19h</td></tr><tr><td>Sábado</td><td>7h às 20h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div><div><div class="rot">Endereço</div><h2>Venha nos ver</h2><p>R. Herminio Casagrande, 71<br>Jardim Virginia, Mogi Guaçu - SP<br>CEP 13855-115</p><p style="margin-top:14px">WhatsApp: (19) 99634-1432</p><p style="margin-top:22px"><a data-btn class="btn" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar no WhatsApp</a></p></div></div></footer>
+<div class="fixo" id="fixo"><a data-btn class="btn" href="https://wa.me/5519996341432?text=Oi%2C%20Labela%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('v',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
